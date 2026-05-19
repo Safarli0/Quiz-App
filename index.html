@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intellect - Quiz Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="start-screen" class="screen">
+            <div class="quiz-header">
+                <h1>Bilik Yarışı</h1>
+                <p>Özünüzü sınamaq üçün 5 suallıq ümumi dünyagörüşü testinə başlayın.</p>
+            </div>
+            <button id="start-btn" class="btn btn-primary">Testə Başla</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class="quiz-progress">
+                <span id="progress-text">Sual: 1 / 5</span>
+                <div class="progress-bar-wrapper">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+            </div>
+
+            <h2 id="question-text" class="question-title">Sual mətni bura gələcək?</h2>
+
+            <div id="options-container" class="options-grid"></div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="btn btn-secondary hide">Növbəti Sual</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <div class="quiz-header">
+                <h1>Test Başa Çatdı!</h1>
+                <p>Nəticəniz aşağıdakı kimidir:</p>
+            </div>
+            
+            <div class="score-card">
+                <span id="score-text">0 / 0</span>
+                <p id="feedback-text">Uğurlar!</p>
+            </div>
+
+            <button id="restart-btn" class="btn btn-primary">Yenidən Başla</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
